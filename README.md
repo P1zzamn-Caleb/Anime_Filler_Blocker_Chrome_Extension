@@ -12,6 +12,10 @@ Anime Filler Blocker is a browser extension that identifies filler episodes on C
 
 The extension uses anime episode data collected from [Anime Filler List](https://www.animefillerlist.com/shows), which is periodically scraped using a separate script and hosted through a static GitHub API that I maintain. When an episode begins playing on Crunchyroll, the extension retrieves its episode information and compares it against the collected data to determine whether it is filler.
 
+## Cross-Browser Compatibility
+
+This project is also available as a Firefox extension. The Firefox version is a port of this Chrome extension, with browser-specific configuration in manifest.json to accommodate Firefox's WebExtension implementation. Both versions share the same core functionality and features.
+
 ## Tech Stack
 
 - **JavaScript:** Web scraping, data processing, API requests, and browser extension functionality.
