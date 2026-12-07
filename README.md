@@ -73,7 +73,7 @@ README.md
 
 ## Other Versions
 
-- [Firefox Extension](link-to-firefox-repo)
+- [Firefox Extension](https://github.com/P1zzamn-Caleb/Anime_Filler_Blocker_Firefox_Extension)
 
 ## Author
 
